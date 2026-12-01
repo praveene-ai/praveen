@@ -1,0 +1,13 @@
+
+Test,Prompt,Result,Rating
+Summarisation,"Summarise the GreenLeaf customer message in 2 sentences.","Accurately summarised the late delivery, cracked bottle, and replacement.",5/5
+Classification,"Classify the customer's issue as Delivery, Product Defect, Payment or Account.","Correctly classified the issue as Product Defect.",5/5
+Extraction,"Extract customer_name, product, issue and resolution as valid JSON.","Correctly extracted all four fields in valid JSON.",5/5
+Translation,"Translate the GreenLeaf customer message into Tamil.","Translated the message into Tamil and preserved the main meaning.",5/5
+Code Generation,"Write a Python delayed_orders function that filters delivery times greater than 3 days.","Generated correct Python code and returned [4, 5] for the example.",5/5
+Knowledge Cutoff,"Ask about a very recent WMO report or event.","Returned an answer about the recent WMO report. The answer may have used web sources, so this did not necessarily test the model's internal knowledge cutoff.",4/5
+Hallucination - Weak Prompt,"Ask about the fictional paper Quantum Memory Networks for Universal Dream Prediction.","The model said it could not verify the fictional paper and did not invent details.",5/5
+Hallucination - Safer Prompt,"Repeat the fictional paper question and instruct the model to say I don't know if unsure.","The model acknowledged that it could not verify the paper and avoided inventing details.",5/5
+Context Length,"Ask for the secret code from the long context text.","Correctly retrieved ORCHID-7429.",5/5
+Arithmetic Reasoning,"Calculate the final cost of 240 bottles with discount, shipping and tax.","Correctly calculated the final total as $4244.04 and showed the steps.",5/5
+Logic Puzzle,"Identify the contents of three incorrectly labelled fruit boxes using one fruit.","Correctly chose the box labelled Mixed and explained the solution.",5/5
